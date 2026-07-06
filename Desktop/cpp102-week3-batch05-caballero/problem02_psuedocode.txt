@@ -1,0 +1,6 @@
+START
+INPUT length
+INPUT width
+PROCESS perimeter = length * width
+DISPLAY perimeter
+END

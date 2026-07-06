@@ -1,0 +1,6 @@
+START
+INPUT num1
+INPUT hours
+PROCESS parking fee = hours / num1
+DISPLAY parking fee
+END

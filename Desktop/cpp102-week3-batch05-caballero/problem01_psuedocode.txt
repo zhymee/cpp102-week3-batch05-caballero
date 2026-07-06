@@ -1,0 +1,6 @@
+START
+INPUT num1
+INPUT num2
+PROCESS difference = num1 - num2
+DISPLAY difference
+END

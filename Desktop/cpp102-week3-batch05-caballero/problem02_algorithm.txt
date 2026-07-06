@@ -1,0 +1,6 @@
+Step 1: START
+Step 2: Ask the user for the length
+Step 3: Ask the user for the width
+Step 4: Compute perimeter = length * width
+Step 5: Display perimeter
+Step 6: END

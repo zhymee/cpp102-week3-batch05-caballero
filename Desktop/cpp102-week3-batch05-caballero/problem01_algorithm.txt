@@ -1,0 +1,6 @@
+Step 1: TART
+Step 2: ask for the covered distance. store it as num1
+Step 3: sk for the user for the distance left. store it as num2
+Step 4: compute diffrence = num1 - num2
+Step 5: Display difference
+Step 6: END

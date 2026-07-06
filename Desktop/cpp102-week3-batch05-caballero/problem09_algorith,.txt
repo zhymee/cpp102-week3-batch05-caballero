@@ -1,0 +1,7 @@
+Step 1: START
+Step 2: Ask for the user point differential. store it as num 1
+Step 3 Check if num1 is greater than zero, less than zero or at zero.
+Step 4: If greater than zero, then display "Win"
+Step 5: If less than zero, then display "Loss"
+Step 6: If it is exactly zero, then display "Tie"
+Step 7: END

@@ -1,0 +1,6 @@
+Step 1: START
+Step 2: Ask the user for the average. store it as num1
+Step 3: Compute MOD >=90
+Step 4: if yes, display "Eligible for Honor Roll"  
+Step 5: if no,display  "Not Eligible for Honor Roll"
+Step 6: END

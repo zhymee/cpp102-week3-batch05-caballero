@@ -1,0 +1,7 @@
+START
+INPUT num1
+IF num1 /2
+  DISPLAY "Even"
+IF num1 
+  DISPLAY "Odd"
+END

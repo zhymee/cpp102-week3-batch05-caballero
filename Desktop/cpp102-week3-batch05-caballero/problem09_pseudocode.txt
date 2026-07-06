@@ -1,0 +1,9 @@
+START
+INPUT num 1
+IF num1 >0
+  DISPLAY "Win"
+IF num1 <0 
+  DISPLAY "Loss"
+IF num1 =0
+  DISPLAY ''Tie"
+END

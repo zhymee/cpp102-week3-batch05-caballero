@@ -1,0 +1,7 @@
+START
+INPUT pay1
+INPUT rates
+INPUT total sales
+PROCESS total pay = pay1 + rates + total sales
+DISPLAY total pay
+END

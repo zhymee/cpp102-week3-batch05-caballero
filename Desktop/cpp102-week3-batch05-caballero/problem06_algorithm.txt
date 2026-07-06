@@ -1,0 +1,7 @@
+Step 1: START
+Step 2: Ask the user for the base pay. Store it as pay1
+Step 3: Ask the user for the comission rate. Store it as rates
+Step 4: Ask the user for the total sales. 
+Step 5: Compute total pay = pay1 + rates + total sales
+Step 6: Display total pay
+Step 7: End

@@ -1,0 +1,6 @@
+Step 1: START
+Step 2: Ask the user for queue numbers. store it as num 1
+Step 3: Check num 1 if if its divisible by 2
+Step 4: If yes, then display "Even"
+Step 5: If no, then display "Odd"
+Step 6: END 

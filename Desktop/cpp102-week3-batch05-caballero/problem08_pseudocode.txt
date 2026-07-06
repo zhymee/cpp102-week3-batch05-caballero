@@ -1,0 +1,8 @@
+START
+INPUT num1
+IF num1 > 90 THEN
+  DISPLAY "Eligible for Honor Roll"
+IF num1 <= 90 THEN 
+  DISPLAY "Not Eligible for Honor Roll"
+END IF
+END

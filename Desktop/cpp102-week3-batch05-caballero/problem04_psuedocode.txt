@@ -1,0 +1,7 @@
+START
+INPUT WPM1
+INPUT WPM2
+INPUT WPM 3
+PROCESS average = ( WPM1 + WPM2 + WPM3 ) / 3
+DISPLAY average
+end
